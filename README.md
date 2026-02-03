@@ -1,16 +1,17 @@
 # mock_location
 
-A new Flutter project.
+1. Mock Location app detected
+2. ismulator device dtected
+3. isJailBroken device detected
+4. isReailDevice detected
+5. isDevelopmentMode detected
+6. Root Detection Details detected
+7. isDevelopment Environment
+8. Build Tags  Has Test Keys
+9. emulatorSpecificRoot
+10. isRooted
+11. VPN Dectected
 
-## Getting Started
+![Selected photo 1](https://github.com/user-attachments/assets/c333c1bb-6710-43f3-b9de-e24316cdc1e5)
+![Selected photo (2)](https://github.com/user-attachments/assets/32820346-f44d-4f9c-ac63-1c0b80408f24)
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
